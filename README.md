@@ -29,7 +29,7 @@ Dark Wake combines oil-market prices, news, chokepoint vessel telemetry, and a m
    .\.venv\Scripts\Activate.ps1
    ```
 
-3. Install the backend dependencies and make your local environment file:
+3. Install the backend dependencies and make your local environment  file:
 
    ```powershell
    pip install -r requirements.txt
